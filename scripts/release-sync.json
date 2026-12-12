@@ -1,0 +1,20 @@
+{
+  "fields": [
+    {
+      "path": "pyproject.toml",
+      "pattern": "^version\\s*=\\s*\"(?P<version>\\d+\\.\\d+\\.\\d+)\"$"
+    },
+    {
+      "path": "tests/fixtures/downstream-extension/Cargo.toml",
+      "pattern": "^tempoch-py\\s*=\\s*\\{[^\\n]*version\\s*=\\s*\"(?P<version>\\d+\\.\\d+\\.\\d+)\""
+    }
+  ],
+  "cargo_locks": [
+    {
+      "path": "tests/fixtures/downstream-extension/Cargo.lock",
+      "packages": [
+        "tempoch-py"
+      ]
+    }
+  ]
+}
